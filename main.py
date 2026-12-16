@@ -14,7 +14,7 @@ import os
 # reserved broth as a safety valve if the soup swings too far the other way.
 PLAN = (
     "1. Off the heat, ladle out one-third of the broth (about 1.3 litres "
-    "from a 4-litre pot) into a jug; keep it.\n"
+    "from a 4-litre pot) into a jug; keep it for tomorrow's sauce.\n"
     "2. Add 1.3 litres kettle-hot water, 2 peeled potatoes in 1-cm dice, "
     "and 1 grated carrot. Simmer 12 minutes, until tender.\n"
     "3. Stir in 1 teaspoon sugar, 2 teaspoons lemon juice, black pepper, "
